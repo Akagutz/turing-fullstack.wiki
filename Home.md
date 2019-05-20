@@ -108,7 +108,10 @@ Payment     |https://youtu.be/P_Bo02pQEz8
 >Once you complete, please send us the code and the link to your hosted solution.
 
 ###### What to Submit: 
->Once you finished the whole project or the submission deadline is over, please send an email to softwarejobs@turing.com with the following information: your full name, the source >code link, hours spent on the project, hosted link, documentation about the back-end >architecture, API documentation.
+> Once you finished the whole project or the submission deadline is over, please send an email to softwarejobs@turing.com with the following information: your full name, the source > code link, hours spent on the project, hosted link, documentation about the back-end 
+> architecture, API documentation.
 
 ###### Question
->If you have any question or concern about our challenge. Please send an email to >softwarejobs@turing.com or create an issue on the Github repository we have given. We >already created a list of Frequently Asked Questions, feel free to check it out: FAQ
+> If you have any question or concern about our challenge. Please send an email to 
+> softwarejobs@turing.com or create an issue on the Github repository we have given. we  
+> already created a list of Frequently Asked Questions, feel free to check it out:[FAQ](https://docs.google.com/document/d/1yXT2sekkZB1L8LVvgCQcZP1133W-i4v9BSlbwx_8IcQ/edit)
