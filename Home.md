@@ -114,4 +114,4 @@ Payment     |https://youtu.be/P_Bo02pQEz8
 ###### Question
 > If you have any question or concern about our challenge. Please send an email to 
 > softwarejobs@turing.com or create an issue on the Github repository we have given. we  
-> already created a list of Frequently Asked Questions, feel free to check it out:[FAQ](https://docs.google.com/document/d/1yXT2sekkZB1L8LVvgCQcZP1133W-i4v9BSlbwx_8IcQ/edit)
+> already created a list of Frequently Asked Questions, feel free to check it out [FAQ](https://docs.google.com/document/d/1yXT2sekkZB1L8LVvgCQcZP1133W-i4v9BSlbwx_8IcQ/edit)
